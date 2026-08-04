@@ -71,3 +71,11 @@ Click the printed URL to open the live dashboard.
 
 ## 🔁 Retraining cadence
 Re-run the notebook whenever you have a fresh export of customer data, replace the 3 files next to `streamlit_app.py`, and the dashboard picks up the new model automatically (Streamlit's cache keys off file content).
+
+## 👨‍💻 Author
+
+**Aditya Jedhe**
+
+GitHub: https://github.com/adj18062004
+
+---
