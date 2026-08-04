@@ -1,0 +1,32 @@
+{
+  "model_name": "LogisticRegression (Tuned)",
+  "features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "SeniorCitizen",
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "test_roc_auc": 0.7795,
+  "test_f1": 0.4248,
+  "best_params": {
+    "classifier__C": 0.1
+  },
+  "n_train": 5634,
+  "n_test": 1409,
+  "trained_at": "2026-07-24T06:09:46.635171"
+}
